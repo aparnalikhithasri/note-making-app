@@ -1,0 +1,207 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f7f9f8;
+  color: #333;
+}
+
+h1 {
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+button {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  background: #a78bfa;
+  color: white;
+  cursor: pointer;
+  margin: 10px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   BOARD LAYOUT
+========================= */
+.board {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  justify-content: space-between;
+}
+
+/* =========================
+   COLUMNS
+========================= */
+.column {
+  flex: 1;
+  min-height: 450px;
+  border-radius: 15px;
+  padding: 10px;
+}
+
+/* Different column colors */
+#new {
+  background: #e9ddff;
+}
+
+#process {
+  background: #d6f0ff;
+}
+
+#pending {
+  background: #ffe4c7;
+}
+
+#done {
+  background: #d4f5e9;
+}
+
+.column h2 {
+  text-align: center;
+  font-weight: 600;
+}
+
+/* =========================
+   CARDS
+========================= */
+.card {
+  background: white;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  position: relative;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* TEXT AREA */
+.card textarea {
+  width: 100%;
+  height: 80px;
+  border: none;
+  resize: none;
+  outline: none;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+  background: transparent;
+}
+
+/* DELETE BUTTON */
+.deleteBtn {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  cursor: pointer;
+}
+
+/* =========================
+   DRAG EFFECT
+========================= */
+.dragging {
+  opacity: 0.5;
+}
+
+/* =========================
+   VOICE BUTTON SPECIAL
+========================= */
+#voiceBtn {
+  background: #ff8fab;
+}
+.column:empty::after {
+  content: "No tasks yet 🥺";
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #888;
+}
+.date {
+  display: block;
+  margin-top: 5px;
+  font-size: 12px;
+  color: #777;
+}
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.column-header button {
+  background: white;
+  color: #555;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 18px;
+  padding: 0;
+}
+
+.column-header button:hover {
+  background: #ddd;
+}
+/* 🌙 DARK MODE */
+.dark {
+  background: #1e1e2f;
+  color: white;
+}
+
+/* Dark columns */
+.dark .column {
+  background: #2c2c3e;
+}
+
+/* Dark cards */
+.dark .card {
+  background: #3a3a4f;
+  color: white;
+}
+
+/* Dark textarea */
+.dark textarea {
+  color: white;
+}   
+body {
+  transition: 0.3s;
+}
+
+/* 🎨 Column Heading Colors */
+
+/* New → Dark Purple 💜 */
+/* 🎨 Column Heading Colors */
+
+/* New → Dark Purple 💜 */
+#new h2 {
+  color: #5a189a;
+}
+
+/* Process → Dark Blue 💙 */
+#process h2 {
+  color: #1d4ed8;
+}
+
+/* Pending → Dark Orange 🧡 */
+#pending h2 {
+  color: #c2410c;
+}
+
+/* Done → Dark Green 💚 */
+#done h2 {
+  color: #166534;
+}

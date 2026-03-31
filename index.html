@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Dream Board</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1 style="text-align:center;">🌸NoteBloom</h1>
+
+  <!-- Top Controls -->
+  <div style="text-align:center;">
+    <button id="voiceBtn">🎤 Speak</button>
+    <button id="themeToggle">🌙</button>
+  </div>
+
+  <!-- BOARD -->
+  <div class="board">
+
+    <!-- NEW COLUMN -->
+    <div class="column" id="new">
+      <div class="column-header">
+        <h2>New ➕</h2>
+        <button onclick="addCard('new','')">+</button>
+      </div>
+    </div>
+
+    <!-- PROCESS COLUMN -->
+    <div class="column" id="process">
+      <div class="column-header">
+        <h2>Process ⚙️</h2>
+        <button onclick="addCard('process','')">+</button>
+      </div>
+    </div>
+
+    <!-- PENDING COLUMN -->
+    <div class="column" id="pending">
+      <div class="column-header">
+        <h2>Pending ⏳</h2>
+        <button onclick="addCard('pending','')">+</button>
+      </div>
+    </div>
+
+    <!-- DONE COLUMN -->
+    <div class="column" id="done">
+      <div class="column-header">
+        <h2>Done ✅</h2>
+        <button onclick="addCard('done','')">+</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
